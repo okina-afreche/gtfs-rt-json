@@ -41,10 +41,10 @@
                         <Order>13</Order>
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
-                        <AimedArrivalTime>2026-12-01T14:35:00+01:00</AimedArrivalTime>
+                        <AimedArrivalTime>2026-12-01T14:34:55+01:00</AimedArrivalTime>
                         <ExpectedArrivalTime>2026-12-01T14:34:55+01:00</ExpectedArrivalTime>
                         <ArrivalStatus>early</ArrivalStatus>
-                        <AimedDepartureTime>2026-12-01T14:35:00+01:00</AimedDepartureTime>
+                        <AimedDepartureTime>2026-12-01T14:34:55+01:00</AimedDepartureTime>
                         <ExpectedDepartureTime>2026-12-01T14:34:55+01:00</ExpectedDepartureTime>
                     </MonitoredCall>
                 </MonitoredVehicleJourney>
@@ -72,10 +72,10 @@
                         <Order>13</Order>
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
-                        <AimedArrivalTime>2026-12-01T14:17:00+01:00</AimedArrivalTime>
+                        <AimedArrivalTime>2026-12-01T14:17:01+01:00</AimedArrivalTime>
                         <ExpectedArrivalTime>2026-12-01T14:17:57+01:00</ExpectedArrivalTime>
                         <ArrivalStatus>delayed</ArrivalStatus>
-                        <AimedDepartureTime>2026-12-01T14:17:00+01:00</AimedDepartureTime>
+                        <AimedDepartureTime>2026-12-01T14:17:01+01:00</AimedDepartureTime>
                         <ExpectedDepartureTime>2026-12-01T14:17:57+01:00</ExpectedDepartureTime>
                     </MonitoredCall>
                 </MonitoredVehicleJourney>
@@ -103,10 +103,10 @@
                         <Order>13</Order>
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
-                        <AimedArrivalTime>2026-12-01T15:10:00+01:00</AimedArrivalTime>
+                        <AimedArrivalTime>2026-12-01T15:09:37+01:00</AimedArrivalTime>
                         <ExpectedArrivalTime>2026-12-01T15:09:55+01:00</ExpectedArrivalTime>
                         <ArrivalStatus>early</ArrivalStatus>
-                        <AimedDepartureTime>2026-12-01T15:10:00+01:00</AimedDepartureTime>
+                        <AimedDepartureTime>2026-12-01T15:09:37+01:00</AimedDepartureTime>
                         <ExpectedDepartureTime>2026-12-01T15:09:55+01:00</ExpectedDepartureTime>
                     </MonitoredCall>
                 </MonitoredVehicleJourney>
@@ -134,10 +134,10 @@
                         <Order>13</Order>
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
-                        <AimedArrivalTime>2026-12-01T14:53:00+01:00</AimedArrivalTime>
+                        <AimedArrivalTime>2026-12-01T14:54:32+01:00</AimedArrivalTime>
                         <ExpectedArrivalTime>2026-12-01T14:52:55+01:00</ExpectedArrivalTime>
                         <ArrivalStatus>early</ArrivalStatus>
-                        <AimedDepartureTime>2026-12-01T14:53:00+01:00</AimedDepartureTime>
+                        <AimedDepartureTime>2026-12-01T14:54:32+01:00</AimedDepartureTime>
                         <ExpectedDepartureTime>2026-12-01T14:52:55+01:00</ExpectedDepartureTime>
                     </MonitoredCall>
                 </MonitoredVehicleJourney>
