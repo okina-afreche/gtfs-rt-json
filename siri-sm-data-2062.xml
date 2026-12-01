@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:ns2="http://www.ifopt.org.uk/acsb" xmlns:ns3="http://www.ifopt.org.uk/ifopt" xmlns:ns4="http://datex2.eu/schema/2_0RC1/2_0" xmlns:ns5="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
     <ServiceDelivery>
-        <ResponseTimestamp>2026-12-01T14:55:10.097561986+01:00</ResponseTimestamp>
+        <ResponseTimestamp>2026-12-01T15:07:20.636952271+01:00</ResponseTimestamp>
         <ProducerRef>OKI</ProducerRef>
-        <ResponseMessageIdentifier>96df39c7-0eaf-4282-8bec-23a0f22316ec</ResponseMessageIdentifier>
-        <RequestMessageRef>4ae69eec-d5e4-4c12-86aa-f7e29fd4add5</RequestMessageRef>
+        <ResponseMessageIdentifier>24b0c954-ae49-43a0-ac41-c0c0c85d9288</ResponseMessageIdentifier>
+        <RequestMessageRef>9077c8ab-25e7-4591-acfe-251a6d0b45b7</RequestMessageRef>
         <Status>true</Status>
         <MoreData>false</MoreData>
         <StopMonitoringDelivery version="2.1">
-            <ResponseTimestamp>2026-12-01T14:55:10.097591845+01:00</ResponseTimestamp>
+            <ResponseTimestamp>2026-12-01T15:07:20.636987545+01:00</ResponseTimestamp>
             <SubscriptionRef>#RequestorREF#12EFS1aaa-2</SubscriptionRef>
-            <RequestMessageRef>4ae69eec-d5e4-4c12-86aa-f7e29fd4add5</RequestMessageRef>
+            <RequestMessageRef>9077c8ab-25e7-4591-acfe-251a6d0b45b7</RequestMessageRef>
             <Status>true</Status>
         </StopMonitoringDelivery>
         <StopMonitoringDelivery version="2.1">
-            <ResponseTimestamp>2026-12-01T14:55:10.246648586+01:00</ResponseTimestamp>
+            <ResponseTimestamp>2026-12-01T15:07:20.748207312+01:00</ResponseTimestamp>
             <SubscriptionRef>#RequestorREF#12EFS1aaa-2</SubscriptionRef>
-            <RequestMessageRef>ca0f106d-0e8a-4847-b942-c59aed0df158</RequestMessageRef>
+            <RequestMessageRef>4660be05-96dc-411f-943a-79abba4d93d2</RequestMessageRef>
             <Status>true</Status>
             <MonitoredStopVisit>
                 <RecordedAtTime>2026-12-01T14:54:08.875948958+01:00</RecordedAtTime>
@@ -50,7 +50,7 @@
                 </MonitoredVehicleJourney>
             </MonitoredStopVisit>
             <MonitoredStopVisit>
-                <RecordedAtTime>2026-12-01T14:34:08.745891265+01:00</RecordedAtTime>
+                <RecordedAtTime>2026-12-01T15:06:09.948726072+01:00</RecordedAtTime>
                 <ItemIdentifier>11-PAPO1-A-2026-12-01T15:38+01:00[Europe/Paris]</ItemIdentifier>
                 <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
                 <MonitoredVehicleJourney>
@@ -66,7 +66,7 @@
                     <DestinationName xml:lang="fr">Pipay</DestinationName>
                     <VehicleJourneyName xml:lang="fr">Tertre</VehicleJourneyName>
                     <FirstOrLastJourney>unspecified</FirstOrLastJourney>
-                    <Monitored>false</Monitored>
+                    <Monitored>true</Monitored>
                     <MonitoredCall>
                         <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
                         <Order>13</Order>
@@ -112,7 +112,7 @@
                 </MonitoredVehicleJourney>
             </MonitoredStopVisit>
             <MonitoredStopVisit>
-                <RecordedAtTime>2026-12-01T14:00:06.509987052+01:00</RecordedAtTime>
+                <RecordedAtTime>2026-12-01T15:06:09.948718328+01:00</RecordedAtTime>
                 <ItemIdentifier>11-PAPO1-A-2026-12-01T15:10+01:00[Europe/Paris]</ItemIdentifier>
                 <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
                 <MonitoredVehicleJourney>
@@ -135,10 +135,10 @@
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
                         <AimedArrivalTime>2026-12-01T15:10:00+01:00</AimedArrivalTime>
-                        <ExpectedArrivalTime>2026-12-01T15:09:55+01:00</ExpectedArrivalTime>
-                        <ArrivalStatus>early</ArrivalStatus>
+                        <ExpectedArrivalTime>2026-12-01T15:12:09+01:00</ExpectedArrivalTime>
+                        <ArrivalStatus>delayed</ArrivalStatus>
                         <AimedDepartureTime>2026-12-01T15:10:00+01:00</AimedDepartureTime>
-                        <ExpectedDepartureTime>2026-12-01T15:09:55+01:00</ExpectedDepartureTime>
+                        <ExpectedDepartureTime>2026-12-01T15:12:09+01:00</ExpectedDepartureTime>
                     </MonitoredCall>
                 </MonitoredVehicleJourney>
             </MonitoredStopVisit>
