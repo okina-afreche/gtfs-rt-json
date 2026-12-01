@@ -21,7 +21,7 @@
             <MonitoredStopVisit>
                 <RecordedAtTime>2026-12-01T12:35:02.897816397+01:00</RecordedAtTime>
                 <ItemIdentifier>11-PAPO1-A-2026-12-01T14:35+01:00[Europe/Paris]</ItemIdentifier>
-                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO:LOC</MonitoringRef>
+                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
                 <MonitoredVehicleJourney>
                     <LineRef>TAN-BUS-SM-VM:Line::11:LOC</LineRef>
                     <FramedVehicleJourneyRef>
@@ -37,7 +37,7 @@
                     <FirstOrLastJourney>unspecified</FirstOrLastJourney>
                     <Monitored>true</Monitored>
                     <MonitoredCall>
-                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO:LOC</StopPointRef>
+                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
                         <Order>13</Order>
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
@@ -52,7 +52,7 @@
             <MonitoredStopVisit>
                 <RecordedAtTime>2026-12-01T14:10:36.588402988+01:00</RecordedAtTime>
                 <ItemIdentifier>11-PAPO1-A-2026-12-01T14:17+01:00[Europe/Paris]</ItemIdentifier>
-                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO:LOC</MonitoringRef>
+                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
                 <MonitoredVehicleJourney>
                     <LineRef>TAN-BUS-SM-VM:Line::11:LOC</LineRef>
                     <FramedVehicleJourneyRef>
@@ -68,7 +68,7 @@
                     <FirstOrLastJourney>unspecified</FirstOrLastJourney>
                     <Monitored>true</Monitored>
                     <MonitoredCall>
-                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO:LOC</StopPointRef>
+                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
                         <Order>13</Order>
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
@@ -83,7 +83,7 @@
             <MonitoredStopVisit>
                 <RecordedAtTime>2026-12-01T14:00:06.509987052+01:00</RecordedAtTime>
                 <ItemIdentifier>11-PAPO1-A-2026-12-01T15:10+01:00[Europe/Paris]</ItemIdentifier>
-                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO:LOC</MonitoringRef>
+                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
                 <MonitoredVehicleJourney>
                     <LineRef>TAN-BUS-SM-VM:Line::11:LOC</LineRef>
                     <FramedVehicleJourneyRef>
@@ -99,7 +99,7 @@
                     <FirstOrLastJourney>unspecified</FirstOrLastJourney>
                     <Monitored>true</Monitored>
                     <MonitoredCall>
-                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO:LOC</StopPointRef>
+                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
                         <Order>13</Order>
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
@@ -114,7 +114,7 @@
             <MonitoredStopVisit>
                 <RecordedAtTime>2026-12-01T13:45:05.366372696+01:00</RecordedAtTime>
                 <ItemIdentifier>11-PAPO1-A-2026-12-01T14:53+01:00[Europe/Paris]</ItemIdentifier>
-                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO:LOC</MonitoringRef>
+                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
                 <MonitoredVehicleJourney>
                     <LineRef>TAN-BUS-SM-VM:Line::11:LOC</LineRef>
                     <FramedVehicleJourneyRef>
@@ -130,7 +130,7 @@
                     <FirstOrLastJourney>unspecified</FirstOrLastJourney>
                     <Monitored>true</Monitored>
                     <MonitoredCall>
-                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO:LOC</StopPointRef>
+                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
                         <Order>13</Order>
                         <StopPointName xml:lang="fr">Parc Potager</StopPointName>
                         <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
