@@ -1,144 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:ns2="http://www.ifopt.org.uk/acsb" xmlns:ns3="http://www.ifopt.org.uk/ifopt" xmlns:ns4="http://datex2.eu/schema/2_0RC1/2_0" xmlns:ns5="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
     <ServiceDelivery>
-        <ResponseTimestamp>2026-12-01T15:07:20.636952271+01:00</ResponseTimestamp>
+        <ResponseTimestamp>2026-12-01T15:14:39.605958219+01:00</ResponseTimestamp>
         <ProducerRef>OKI</ProducerRef>
-        <ResponseMessageIdentifier>24b0c954-ae49-43a0-ac41-c0c0c85d9288</ResponseMessageIdentifier>
-        <RequestMessageRef>9077c8ab-25e7-4591-acfe-251a6d0b45b7</RequestMessageRef>
+        <ResponseMessageIdentifier>0e0196e5-32a6-45e8-ac37-6085a4e66aa4</ResponseMessageIdentifier>
+        <RequestMessageRef>e90e3677-5699-4377-9127-a5fe11e99fea</RequestMessageRef>
         <Status>true</Status>
         <MoreData>false</MoreData>
         <StopMonitoringDelivery version="2.1">
-            <ResponseTimestamp>2026-12-01T15:07:20.636987545+01:00</ResponseTimestamp>
+            <ResponseTimestamp>2026-12-01T15:14:39.605994984+01:00</ResponseTimestamp>
             <SubscriptionRef>#RequestorREF#12EFS1aaa-2</SubscriptionRef>
-            <RequestMessageRef>9077c8ab-25e7-4591-acfe-251a6d0b45b7</RequestMessageRef>
+            <RequestMessageRef>e90e3677-5699-4377-9127-a5fe11e99fea</RequestMessageRef>
             <Status>true</Status>
         </StopMonitoringDelivery>
         <StopMonitoringDelivery version="2.1">
-            <ResponseTimestamp>2026-12-01T15:07:20.748207312+01:00</ResponseTimestamp>
+            <ResponseTimestamp>2026-12-01T15:14:39.737210014+01:00</ResponseTimestamp>
             <SubscriptionRef>#RequestorREF#12EFS1aaa-2</SubscriptionRef>
-            <RequestMessageRef>4660be05-96dc-411f-943a-79abba4d93d2</RequestMessageRef>
+            <RequestMessageRef>bacfbcb3-7eb9-4160-a7c4-7407ad911724</RequestMessageRef>
             <Status>true</Status>
             <MonitoredStopVisit>
-                <RecordedAtTime>2026-12-01T14:54:08.875948958+01:00</RecordedAtTime>
-                <ItemIdentifier>11-PAPO1-A-2026-12-01T15:51+01:00[Europe/Paris]</ItemIdentifier>
-                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
+                <RecordedAtTime>2026-12-01T15:01:21.786403304+01:00</RecordedAtTime>
+                <ItemIdentifier>1-BJOI1-R-2026-12-01T15:24+01:00[Europe/Paris]</ItemIdentifier>
+                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:BJOI1:LOC</MonitoringRef>
                 <MonitoredVehicleJourney>
-                    <LineRef>TAN-BUS-SM-VM:Line::11:LOC</LineRef>
+                    <LineRef>TAN-BUS-SM-VM:Line::1:LOC</LineRef>
                     <FramedVehicleJourneyRef>
                         <DataFrameRef>any</DataFrameRef>
-                        <DatedVehicleJourneyRef>TAN-BUS-SM-VM:VehicleJourney::00002508710053270120:LOC</DatedVehicleJourneyRef>
+                        <DatedVehicleJourneyRef>TAN-BUS-SM-VM:VehicleJourney::00002410140050503482:LOC</DatedVehicleJourneyRef>
                     </FramedVehicleJourneyRef>
-                    <VehicleMode>bus</VehicleMode>
-                    <PublishedLineName xml:lang="fr">Tertre - Perray</PublishedLineName>
-                    <DirectionName>A</DirectionName>
-                    <DestinationRef>TAN-BUS-SM-VM:StopPoint:Q:PIPA1:LOC</DestinationRef>
-                    <DestinationName xml:lang="fr">Pipay</DestinationName>
-                    <VehicleJourneyName xml:lang="fr">Tertre</VehicleJourneyName>
+                    <VehicleMode>tram</VehicleMode>
+                    <PublishedLineName xml:lang="fr">François Mitterrand / Jamet - Beaujoire / Babinière</PublishedLineName>
+                    <DirectionName>R</DirectionName>
+                    <DestinationRef>TAN-BUS-SM-VM:StopPoint:Q:BJOI1:LOC</DestinationRef>
+                    <DestinationName xml:lang="fr">Beaujoire</DestinationName>
+                    <VehicleJourneyName xml:lang="fr">Beaujoire / Babinière</VehicleJourneyName>
                     <FirstOrLastJourney>unspecified</FirstOrLastJourney>
                     <Monitored>true</Monitored>
                     <MonitoredCall>
-                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
-                        <Order>13</Order>
-                        <StopPointName xml:lang="fr">Parc Potager</StopPointName>
-                        <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
-                        <AimedArrivalTime>2026-12-01T15:51:00+01:00</AimedArrivalTime>
-                        <ExpectedArrivalTime>2026-12-01T15:50:46+01:00</ExpectedArrivalTime>
-                        <ArrivalStatus>early</ArrivalStatus>
-                        <AimedDepartureTime>2026-12-01T15:51:00+01:00</AimedDepartureTime>
-                        <ExpectedDepartureTime>2026-12-01T15:50:46+01:00</ExpectedDepartureTime>
+                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:BJOI1:LOC</StopPointRef>
+                        <Order>35</Order>
+                        <StopPointName xml:lang="fr">Beaujoire</StopPointName>
+                        <DestinationDisplay xml:lang="fr">Beaujoire</DestinationDisplay>
+                        <AimedArrivalTime>2026-12-01T15:24:01+01:00</AimedArrivalTime>
+                        <ExpectedArrivalTime>2026-12-01T15:24:52+01:00</ExpectedArrivalTime>
+                        <ArrivalStatus>onTime</ArrivalStatus>
+                        <AimedDepartureTime>2026-12-01T15:24:02+01:00</AimedDepartureTime>
+                        <ExpectedDepartureTime>2026-12-01T15:24:52+01:00</ExpectedDepartureTime>
                     </MonitoredCall>
                 </MonitoredVehicleJourney>
             </MonitoredStopVisit>
             <MonitoredStopVisit>
-                <RecordedAtTime>2026-12-01T15:06:09.948726072+01:00</RecordedAtTime>
-                <ItemIdentifier>11-PAPO1-A-2026-12-01T15:38+01:00[Europe/Paris]</ItemIdentifier>
-                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
+                <RecordedAtTime>2026-12-01T15:02:51.797058832+01:00</RecordedAtTime>
+                <ItemIdentifier>1-BJOI1-R-2026-12-01T15:16+01:00[Europe/Paris]</ItemIdentifier>
+                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:BJOI1:LOC</MonitoringRef>
                 <MonitoredVehicleJourney>
-                    <LineRef>TAN-BUS-SM-VM:Line::11:LOC</LineRef>
+                    <LineRef>TAN-BUS-SM-VM:Line::1:LOC</LineRef>
                     <FramedVehicleJourneyRef>
                         <DataFrameRef>any</DataFrameRef>
-                        <DatedVehicleJourneyRef>TAN-BUS-SM-VM:VehicleJourney::00002508710053270221:LOC</DatedVehicleJourneyRef>
+                        <DatedVehicleJourneyRef>TAN-BUS-SM-VM:VehicleJourney::00002410140050503218:LOC</DatedVehicleJourneyRef>
                     </FramedVehicleJourneyRef>
-                    <VehicleMode>bus</VehicleMode>
-                    <PublishedLineName xml:lang="fr">Tertre - Perray</PublishedLineName>
-                    <DirectionName>A</DirectionName>
-                    <DestinationRef>TAN-BUS-SM-VM:StopPoint:Q:PIPA1:LOC</DestinationRef>
-                    <DestinationName xml:lang="fr">Pipay</DestinationName>
-                    <VehicleJourneyName xml:lang="fr">Tertre</VehicleJourneyName>
+                    <VehicleMode>tram</VehicleMode>
+                    <PublishedLineName xml:lang="fr">François Mitterrand / Jamet - Beaujoire / Babinière</PublishedLineName>
+                    <DirectionName>R</DirectionName>
+                    <DestinationRef>TAN-BUS-SM-VM:StopPoint:Q:BJOI1:LOC</DestinationRef>
+                    <DestinationName xml:lang="fr">Beaujoire</DestinationName>
+                    <VehicleJourneyName xml:lang="fr">Beaujoire / Babinière</VehicleJourneyName>
                     <FirstOrLastJourney>unspecified</FirstOrLastJourney>
                     <Monitored>true</Monitored>
                     <MonitoredCall>
-                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
-                        <Order>13</Order>
-                        <StopPointName xml:lang="fr">Parc Potager</StopPointName>
-                        <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
-                        <AimedArrivalTime>2026-12-01T15:38:00+01:00</AimedArrivalTime>
-                        <ExpectedArrivalTime>2026-12-01T15:37:46+01:00</ExpectedArrivalTime>
-                        <ArrivalStatus>early</ArrivalStatus>
-                        <AimedDepartureTime>2026-12-01T15:38:00+01:00</AimedDepartureTime>
-                        <ExpectedDepartureTime>2026-12-01T15:37:46+01:00</ExpectedDepartureTime>
-                    </MonitoredCall>
-                </MonitoredVehicleJourney>
-            </MonitoredStopVisit>
-            <MonitoredStopVisit>
-                <RecordedAtTime>2026-12-01T14:19:37.648296777+01:00</RecordedAtTime>
-                <ItemIdentifier>11-PAPO1-A-2026-12-01T15:24+01:00[Europe/Paris]</ItemIdentifier>
-                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
-                <MonitoredVehicleJourney>
-                    <LineRef>TAN-BUS-SM-VM:Line::11:LOC</LineRef>
-                    <FramedVehicleJourneyRef>
-                        <DataFrameRef>any</DataFrameRef>
-                        <DatedVehicleJourneyRef>TAN-BUS-SM-VM:VehicleJourney::00002508710053270107:LOC</DatedVehicleJourneyRef>
-                    </FramedVehicleJourneyRef>
-                    <VehicleMode>bus</VehicleMode>
-                    <PublishedLineName xml:lang="fr">Tertre - Perray</PublishedLineName>
-                    <DirectionName>A</DirectionName>
-                    <DestinationRef>TAN-BUS-SM-VM:StopPoint:Q:PIPA1:LOC</DestinationRef>
-                    <DestinationName xml:lang="fr">Pipay</DestinationName>
-                    <VehicleJourneyName xml:lang="fr">Tertre</VehicleJourneyName>
-                    <FirstOrLastJourney>unspecified</FirstOrLastJourney>
-                    <Monitored>true</Monitored>
-                    <MonitoredCall>
-                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
-                        <Order>13</Order>
-                        <StopPointName xml:lang="fr">Parc Potager</StopPointName>
-                        <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
-                        <AimedArrivalTime>2026-12-01T15:24:00+01:00</AimedArrivalTime>
-                        <ExpectedArrivalTime>2026-12-01T15:23:46+01:00</ExpectedArrivalTime>
-                        <ArrivalStatus>early</ArrivalStatus>
-                        <AimedDepartureTime>2026-12-01T15:24:00+01:00</AimedDepartureTime>
-                        <ExpectedDepartureTime>2026-12-01T15:23:46+01:00</ExpectedDepartureTime>
-                    </MonitoredCall>
-                </MonitoredVehicleJourney>
-            </MonitoredStopVisit>
-            <MonitoredStopVisit>
-                <RecordedAtTime>2026-12-01T15:06:09.948718328+01:00</RecordedAtTime>
-                <ItemIdentifier>11-PAPO1-A-2026-12-01T15:10+01:00[Europe/Paris]</ItemIdentifier>
-                <MonitoringRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</MonitoringRef>
-                <MonitoredVehicleJourney>
-                    <LineRef>TAN-BUS-SM-VM:Line::11:LOC</LineRef>
-                    <FramedVehicleJourneyRef>
-                        <DataFrameRef>any</DataFrameRef>
-                        <DatedVehicleJourneyRef>TAN-BUS-SM-VM:VehicleJourney::00002508710053270156:LOC</DatedVehicleJourneyRef>
-                    </FramedVehicleJourneyRef>
-                    <VehicleMode>bus</VehicleMode>
-                    <PublishedLineName xml:lang="fr">Tertre - Perray</PublishedLineName>
-                    <DirectionName>A</DirectionName>
-                    <DestinationRef>TAN-BUS-SM-VM:StopPoint:Q:PIPA1:LOC</DestinationRef>
-                    <DestinationName xml:lang="fr">Pipay</DestinationName>
-                    <VehicleJourneyName xml:lang="fr">Tertre</VehicleJourneyName>
-                    <FirstOrLastJourney>unspecified</FirstOrLastJourney>
-                    <Monitored>true</Monitored>
-                    <MonitoredCall>
-                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:PAPO1:LOC</StopPointRef>
-                        <Order>13</Order>
-                        <StopPointName xml:lang="fr">Parc Potager</StopPointName>
-                        <DestinationDisplay xml:lang="fr">Pipay</DestinationDisplay>
-                        <AimedArrivalTime>2026-12-01T15:10:00+01:00</AimedArrivalTime>
-                        <ExpectedArrivalTime>2026-12-01T15:12:09+01:00</ExpectedArrivalTime>
+                        <StopPointRef>TAN-BUS-SM-VM:StopPoint:Q:BJOI1:LOC</StopPointRef>
+                        <Order>35</Order>
+                        <StopPointName xml:lang="fr">Beaujoire</StopPointName>
+                        <DestinationDisplay xml:lang="fr">Beaujoire</DestinationDisplay>
+                        <AimedArrivalTime>2026-12-01T15:16:52+01:00</AimedArrivalTime>
+                        <ExpectedArrivalTime>2026-12-01T15:22:52+01:00</ExpectedArrivalTime>
                         <ArrivalStatus>delayed</ArrivalStatus>
-                        <AimedDepartureTime>2026-12-01T15:10:00+01:00</AimedDepartureTime>
-                        <ExpectedDepartureTime>2026-12-01T15:12:09+01:00</ExpectedDepartureTime>
+                        <AimedDepartureTime>2026-12-01T15:16:52+01:00</AimedDepartureTime>
+                        <ExpectedDepartureTime>2026-12-01T15:22:52+01:00</ExpectedDepartureTime>
                     </MonitoredCall>
                 </MonitoredVehicleJourney>
             </MonitoredStopVisit>
